@@ -1,0 +1,20 @@
+{
+  "name": "blackpandabot",
+  "version": "1.0.0",
+  "description": "Bot Discord qui crée automatiquement un serveur complet avec rôles et salons",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "engines": {
+    "node": "18.x"
+  },
+  "keywords": [],
+  "author": "ShadowPanda62",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "discord.js": "^14.25.1",
+    "dotenv": "^17.3.1"
+  }
+}
